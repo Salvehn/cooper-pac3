@@ -41,7 +41,7 @@
   },
   [4] = { ["self"] = {
    ["ClassName"] = "model", ["Name"] = "Visor continuous soft glow", ["UniqueID"] = "1842779001",
-   ["Model"] = "mdlhttps://raw.githubusercontent.com/Salvehn/cooper-pac3/main/visor_soft.zip", ["BoneMerge"] = true,
+   ["Model"] = "mdlhttps://raw.githubusercontent.com/Salvehn/cooper-pac3/3ce6e63b4bf530258dcc7b84c319fcc3bf93bd4e/visor_soft.zip", ["BoneMerge"] = true,
    ["Color"] = Vector(55, 190, 255), ["Alpha"] = 1, ["Translucent"] = true, ["DrawShadow"] = false,
   }, ["children"] = {} },
   [5] = { ["self"] = {
